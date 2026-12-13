@@ -9,7 +9,6 @@ import {
   FileText,
   Mail,
   Menu,
-  MessageCircle,
   PenLine,
   Quote,
   Sparkles,
